@@ -42,12 +42,11 @@ De robot rijdt stabiel met volgende parameters:
 
 | Parameter | Waarde |
 |---|---|
-| Cyclustijd | [waarde] µs |
-| Basissnelheid (power) | [waarde] |
-| diff | [waarde] |
-| Kp | [waarde] |
-| Ki | [waarde] |
-| Kd | [waarde] |
+| Cyclustijd | [2000] µs |
+| Basissnelheid (power) | [160] |
+| Kp | [0.075] |
+| Ki | [0] |
+| Kd | [0.0005] |
 
 ## start/stop button
 De drukknop zit rechts vooraan op de robot. 
